@@ -62,6 +62,8 @@ navigation:
     url: /books/
   - title: projects
     url: /projects/
+  - title: hobbies
+    url: /hobbies/
   - title: about
     url: /
 

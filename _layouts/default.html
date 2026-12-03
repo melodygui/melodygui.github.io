@@ -95,7 +95,7 @@
     {% include header.html %}
     <div class="content-wrapper">
       {% include sidebar.html %}
-      <main class="mobile-main" style="{% if page.layout == 'post' or page.url == '/about/' %}padding-top: 24px;{% endif %}">
+      <main class="mobile-main" style="{% if page.layout == 'post' or page.url == '/' %}padding-top: 24px;{% endif %}">
         {{ content }}
       </main>
     </div>

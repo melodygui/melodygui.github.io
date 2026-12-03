@@ -17,8 +17,8 @@ permalink: /
   </p>
 
   <img
-    src="/la-arts-district.jpg"
-    alt="LA Arts District"
-    style="max-width: 100%; border-radius: 4px; margin-top: 8px; display: block;"
+    src="/mudd-hall.jpg"
+    alt="Mudd Hall"
+    style="max-width: 240px; width: 100%; border-radius: 4px; margin-top: 8px; display: block;"
   />
 </div>
