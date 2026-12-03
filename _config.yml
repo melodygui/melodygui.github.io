@@ -33,7 +33,7 @@ markdown: kramdown
 highlighter: rouge
 permalink: /posts/:slug/
 paginate: 3
-paginate_path: "/page:num/"
+paginate_path: "/posts/page:num/"
 
 # Collections
 collections:
@@ -57,13 +57,13 @@ defaults:
 # Navigation
 navigation:
   - title: posts
-    url: /
+    url: /posts/
   - title: books
     url: /books/
   - title: projects
     url: /projects/
   - title: about
-    url: /about/
+    url: /
 
 # Exclude from build
 exclude:

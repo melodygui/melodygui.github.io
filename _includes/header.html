@@ -39,7 +39,7 @@
           {% assign current = true %}
         {% elsif page.url == '/' and item.url == '/' %}
           {% assign current = true %}
-        {% elsif page.layout == 'post' and item.url == '/' %}
+        {% elsif page.layout == 'post' and item.url == '/posts/' %}
           {% assign current = true %}
         {% endif %}
         <a

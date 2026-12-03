@@ -2,8 +2,7 @@
 layout: default
 title: About
 description: Learn more about this site and its purpose
-breadcrumb: about
-permalink: /about/
+permalink: /
 ---
 
 <div style="font-size: 16px; line-height: 1.5; color: #000;">
@@ -16,4 +15,10 @@ permalink: /about/
   <p style="margin: 0 0 16px 0;">
     I also believe it's essential that we slow down the development of AI. <a href="https://us2.campaign-archive.com/?e=de0884353a&u=aba12f58bbe8075560abdc5b7&id=10590d1593" style="color: #0070f3; text-decoration: underline;">This 80,000 Hours piece</a> is a good place to start if you want career advice and actions you can take today. In the age of AI, I think it's especially important to remember what it <em>feels</em> like, and means, to be human — math is important and cool, but it isn't the answer to everything (or the most important thing about being human, probably). And the bottom line is: we should never outsource our thinking to AI!
   </p>
+
+  <img
+    src="/la-arts-district.jpg"
+    alt="LA Arts District"
+    style="max-width: 100%; border-radius: 4px; margin-top: 8px; display: block;"
+  />
 </div>
