@@ -1,0 +1,6 @@
+_site/
+.jekyll-cache/
+.bundle/
+.ruby-version
+Gemfile.lock
+.DS_Store
