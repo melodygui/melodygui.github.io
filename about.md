@@ -19,6 +19,6 @@ permalink: /
   <img
     src="/mudd-hall.jpg"
     alt="Mudd Hall"
-    style="max-width: 240px; width: 100%; border-radius: 4px; margin-top: 8px; display: block;"
+    style="max-width: 240px; width: 100%; border-radius: 4px; margin: 8px auto 0; display: block;"
   />
 </div>
